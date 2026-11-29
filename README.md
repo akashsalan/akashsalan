@@ -7,7 +7,23 @@
 
 I'm a **Full Stack Engineer Intern at VALSEA** and a computer science engineering student at the **Central University of Jammu**. At VALSEA, I build APIs for live, two-way translation. My own projects take speech recognition onto Android phones and make retinal image classifications easier to inspect.
 
-[LinkedIn](https://www.linkedin.com/in/akashsalan) · [Projects](#featured-projects) · [Experience](#experience) · [Technical skills](#technical-skills) · [Education](#education)
+[LinkedIn](https://www.linkedin.com/in/akashsalan) · [Contributions](#github-contributions) · [Projects](#featured-projects) · [Experience](#experience) · [Technical skills](#technical-skills) · [Education](#education)
+
+## GitHub contributions
+
+**Merged into Project N.O.M.A.D.** I fixed a connectivity check that disabled installs and updates when a network blocked the primary probe. The app now checks multiple endpoints in parallel and stays usable when any of them responds. [View merged PR #954](https://github.com/Crosstalk-Solutions/project-nomad/pull/954)
+
+<!-- github-contributions:start -->
+
+| Public pull requests | GitHub contribution calendar |
+| --- | --- |
+| [**4** merged](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Amerged&type=pullrequests) | **172** contributions in the last 365 days |
+| [**1** merged outside my repositories](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Amerged+-user%3Aakashsalan&type=pullrequests) | **2 days** current streak · **4 days** longest streak |
+| [**1** open](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Aopen&type=pullrequests) · [viap #28](https://github.com/Chunyu33/viap/pull/28) | **34** active days in the last 365 days |
+
+<sub>Updated 29 Nov 2026 (India time). Streaks count consecutive days with activity on my [public contribution calendar](https://github.com/akashsalan?tab=overview). Longest streak covers my account history.</sub>
+
+<!-- github-contributions:end -->
 
 ## Featured projects
 
