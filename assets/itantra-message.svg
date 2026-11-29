@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180" role="img" aria-labelledby="title desc">
+<title id="title">How an iTantra voice message travels</title>
+<desc id="desc">The sender transcribes speech, a text packet travels across a local link, and the other phone reads it aloud.</desc>
+<defs>
+  <pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".72" fill="#a5b5a8"/></pattern>
+  <style>
+    .bar { transform-box: fill-box; transform-origin: center; animation: speak 1.3s ease-in-out infinite alternate; }
+    .b2 { animation-delay: -.7s; } .b3 { animation-delay: -1s; } .b4 { animation-delay: -.2s; }
+    .packet { animation: transmit 5.8s cubic-bezier(.42,0,.4,1) infinite; }
+    .echo { animation: receive 5.8s linear infinite; }
+    @keyframes speak { from { transform: scaleY(.45); } to { transform: scaleY(1); } }
+    @keyframes transmit { 0%,12% { transform: translateX(-204px); opacity: 0; } 20% { opacity: 1; } 44%,54% { transform: translateX(0); opacity: 1; } 82% { opacity: 1; } 89%,100% { transform: translateX(204px); opacity: 0; } }
+    @keyframes receive { 0%,68%,100% { opacity: .36; } 78%,90% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .bar,.packet,.echo { animation: none; } }
+  </style>
+</defs>
+<rect x="1" y="1" width="898" height="178" rx="17" fill="#f0f4eb" stroke="#cbdbcf" stroke-width="2"/>
+<rect x="14" y="14" width="872" height="152" rx="10" fill="url(#grain)" opacity=".24"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M215 73H685" stroke="#a3b9ad" stroke-width="2" stroke-dasharray="3 7"/>
+  <path d="m333 69 5 4-5 4m227-8 5 4-5 4" stroke="#648077" stroke-width="2"/>
+</g>
+<g transform="translate(188 73)">
+  <rect x="-51" y="-31" width="102" height="62" rx="17" fill="#17363c"/>
+  <g fill="#ade9c9">
+    <rect class="bar" x="-24" y="-7" width="6" height="14" rx="3"/>
+    <rect class="bar b2" x="-13" y="-15" width="6" height="30" rx="3"/>
+    <rect class="bar b3" x="-2" y="-21" width="6" height="42" rx="3"/>
+    <rect class="bar b4" x="9" y="-11" width="6" height="22" rx="3"/>
+    <rect class="bar" x="20" y="-6" width="6" height="12" rx="3"/>
+  </g>
+</g>
+<g transform="translate(450 73)">
+  <g class="packet">
+    <rect x="-29" y="-22" width="58" height="44" rx="11" fill="#c3ead3" stroke="#497e70" stroke-width="2"/>
+    <path d="M-14-8h28m-28 8h28m-28 8h17" fill="none" stroke="#275c51" stroke-width="2.7" stroke-linecap="round"/>
+  </g>
+</g>
+<g transform="translate(712 73)">
+  <rect x="-51" y="-31" width="102" height="62" rx="17" fill="#17363c"/>
+  <path d="M-21-6h8l12-10v32L-13 6h-8z" fill="#ade9c9"/>
+  <g class="echo" stroke="#ade9c9" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M7-9q9 9 0 18m8-26q16 17 0 34"/>
+  </g>
+</g>
+<g fill="#17363c" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="600" text-anchor="middle">
+  <text x="188" y="142">Transcribe</text>
+  <text x="450" y="142">Send text</text>
+  <text x="712" y="142">Read aloud</text>
+</g>
+</svg>

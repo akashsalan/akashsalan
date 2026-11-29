@@ -1,21 +1,72 @@
-# Akash Salan
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/akashsalan/akashsalan/main/assets/profile-header-still.png">
+    <img src="https://raw.githubusercontent.com/akashsalan/akashsalan/main/assets/profile-header.svg" width="100%" alt="Akash Salan · Backend engineering and applied machine learning">
+  </picture>
+</h1>
 
-I'm a computer science engineering student building speech tools, Windows applications, and Python APIs. I'm especially interested in what can run on the device itself, from transcribing speech on a phone to reading text on a desktop screen.
+I'm a **Full Stack Engineer Intern at VALSEA** and a computer science engineering student at the **Central University of Jammu**. At VALSEA, I build APIs for live, two-way translation. My own projects take speech recognition onto Android phones and make retinal image classifications easier to inspect.
 
-[LinkedIn](https://www.linkedin.com/in/akashsalan) · [GitHub repositories](https://github.com/akashsalan?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/akashsalan) · [Projects](#featured-projects) · [Experience](#experience) · [Technical skills](#technical-skills) · [Education](#education)
 
-## Selected projects
+## Featured projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [iTantra](https://github.com/akashsalan/itantra-offline-voice) | Lets nearby Android phones exchange spoken messages offline in ten languages. The sender transcribes speech on-device, and the receiving phone reads the transcript aloud. | Kotlin, Jetpack Compose |
-| [Phantom-OS](https://github.com/akashsalan/phantom-os) | Brings screen text recognition and live audio transcription into a keyboard-driven Windows overlay. | C#, .NET, WPF |
-| [Asli Fasal](https://github.com/akashsalan/AI-Crop-Recommendation) | Ranks crops using soil conditions, rainfall, and sowing month, then suggests a fertilizer plan. | Python, FastAPI, JavaScript |
-| [Career Recommender API](https://github.com/akashsalan/career-recommender) | Suggests career paths from a student's academic stream, strongest subject, and interests using a decision tree. | Python, Flask, scikit-learn |
+### iTantra · Offline voice messaging
+
+Two nearby Android phones can exchange spoken messages in **10 languages** without an internet connection. The sender transcribes speech locally and sends a compact Protobuf message over Wi-Fi Direct, local Wi-Fi, or Bluetooth. The receiving phone reads the transcript aloud.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/akashsalan/akashsalan/main/assets/itantra-message-still.png">
+  <img src="https://raw.githubusercontent.com/akashsalan/akashsalan/main/assets/itantra-message.svg" width="100%" alt="iTantra message flow. The sender transcribes speech, a local connection carries the text, and the receiver synthesizes speech.">
+</picture>
+
+On a **Moto G34 5G**, transcription took **0.13 seconds per second of speech**. From the moment the speaker stopped to the end of playback on the receiving phone, the measured time was **3.43 seconds**.
+
+Built with Kotlin, Jetpack Compose, ONNX, and Protobuf for Smart India Hackathon 2026 (PS 26173). [Explore iTantra](https://github.com/akashsalan/itantra-offline-voice)
+
+### Retinal A-eye · Explainable image classification
+
+I trained an EfficientNet-B0 model to classify four retinal conditions. The pipeline checks the input image before classification. A Grad-CAM implementation I wrote highlights which image regions influenced the prediction. A React and TypeScript interface connects to a FastAPI backend that generates PDF reports and stores results in Supabase.
+
+<details>
+<summary><strong>More public projects</strong></summary>
+
+- **Phantom-OS** brings screen text recognition and live audio transcription into a keyboard-driven Windows overlay built with C# and WPF. [Repository](https://github.com/akashsalan/phantom-os)
+- **Asli Fasal** ranks crops using soil conditions, rainfall, and sowing month, then suggests a fertilizer plan through a FastAPI service. [Repository](https://github.com/akashsalan/AI-Crop-Recommendation)
+- **Career Recommender API** uses a decision tree to suggest career paths from a student's academic stream, strongest subject, and interests. [Repository](https://github.com/akashsalan/career-recommender)
+
+</details>
 
 ## Experience
 
-- **Software Engineering Intern · TechX** — Built components for ingesting and evaluating conversation data and managed development instances for the analysis platform.
-- **AI/ML Intern · HEProAI** — Developed features and scoring models for a student profiling and recommendation system.
-- **Cybersecurity Intern · CDAC, Noida** — Built a ransomware simulator for security training and assessed software vulnerabilities.
-- **AI Intern · Edunet (Microsoft & AICTE)** — Prepared datasets and trained and evaluated machine learning models with scikit-learn.
+**Full Stack Engineer Intern · VALSEA Pte. Ltd.**<br>
+July 2026–present · Singapore, remote
+
+- Build and maintain **15+ REST APIs**, including routing and validation for a live translation application.
+- Cut **p95 API latency by 35%** after testing with **500+ virtual users** in k6 and fixing bottlenecks. Built Grafana dashboards using AWS CloudWatch metrics.
+- Migrated **three backend services** from Railway to Google Cloud, containerized them with Docker, and deployed them on Kubernetes.
+- Led a backend security audit and fixed **10+ issues** across validation, rate limiting, secrets handling, and access controls.
+
+| Previous role | Contribution |
+| --- | --- |
+| **Software Engineering Intern · TechX**<br>Feb–Apr 2026 | Improved the reliability of AIArchives conversation ingestion across three Python modules. |
+| **AI/ML Intern · HEProAI**<br>Jan–Mar 2026 | Built preprocessing pipelines for 5,000+ student records. Three scoring models cut manual review time by 40%. |
+| **Cybersecurity Intern · CDAC**<br>Apr–Jun 2025 | Performed vulnerability assessments and security testing in isolated environments. |
+| **AI Intern · Edunet Foundation (Microsoft & AICTE)**<br>Apr–May 2025 | Trained and evaluated supervised learning models with scikit-learn on a dataset of 10,000+ records. |
+
+## Technical skills
+
+| Area | Tools I work with |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, Kotlin, C++, Java, SQL |
+| Backend & data | FastAPI, Flask, Node.js, Pydantic, PostgreSQL, Supabase |
+| Infrastructure & performance | Docker, Kubernetes, Google Cloud, AWS CloudWatch, Grafana, k6, Linux |
+| Machine learning & vision | PyTorch, ONNX, scikit-learn, OpenCV, pandas, NumPy |
+| Web & Android | React, Next.js, Tailwind CSS, Jetpack Compose |
+
+## Education
+
+**B.Tech in Computer Science Engineering · Central University of Jammu**<br>
+July 2024–present · Jammu, India
+
+Coursework includes data structures and algorithms, software engineering, cloud computing, artificial intelligence, and machine learning.
