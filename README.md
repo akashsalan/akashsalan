@@ -1,119 +1,21 @@
-<div align="center">
+# Akash Salan
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Akash;AI+%7C+Backend+%7C+Systems+Engineer;Building+real-world+intelligent+systems;Focused+on+performance+%26+scalability" />
+I'm a computer science engineering student building speech tools, Windows applications, and Python APIs. I'm especially interested in what can run on the device itself, from transcribing speech on a phone to reading text on a desktop screen.
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/akashsalan) · [GitHub repositories](https://github.com/akashsalan?tab=repositories)
 
----
+## Selected projects
 
-## 👨‍💻 About Me
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [iTantra](https://github.com/akashsalan/itantra-offline-voice) | Lets nearby Android phones exchange spoken messages offline in ten languages. The sender transcribes speech on-device, and the receiving phone reads the transcript aloud. | Kotlin, Jetpack Compose |
+| [Phantom-OS](https://github.com/akashsalan/phantom-os) | Brings screen text recognition and live audio transcription into a keyboard-driven Windows overlay. | C#, .NET, WPF |
+| [Asli Fasal](https://github.com/akashsalan/AI-Crop-Recommendation) | Ranks crops using soil conditions, rainfall, and sowing month, then suggests a fertilizer plan. | Python, FastAPI, JavaScript |
+| [Career Recommender API](https://github.com/akashsalan/career-recommender) | Suggests career paths from a student's academic stream, strongest subject, and interests using a decision tree. | Python, Flask, scikit-learn |
 
-I’m a **Computer Science Engineering student** focused on building **real-world AI systems, backend architectures, and security-driven applications**.
+## Experience
 
-- 🧠 Strong in **AI/ML + system design**
-- ⚡ Experience with **scalable backend systems & APIs**
-- 🔒 Background in **cybersecurity & threat modeling**
-- 🚀 Passionate about building **practical, high-impact tools**
-
----
-
-## 🚀 Featured Project
-
-### 👻 Phantom-OS  
-> Invisible, real-time AI cognitive overlay for Windows
-
-- 🥷 Stealth system using low-level Windows APIs  
-- 📷 OCR-based screen intelligence pipeline  
-- 🎙️ Real-time audio transcription (WASAPI)  
-- ⚡ Keyboard-driven, zero-latency workflow  
-- 🔒 Local-first architecture with encrypted API keys  
-
-🔗 https://github.com/akashsalan/phantom-os
-
-## 🧪 Currently Building
-
-- 🔬 Working on a **confidential AI + computer vision project** in healthcare diagnostics  
-- ⚡ Exploring high-performance, real-time systems  
----
-
-## 💼 Experience
-
-**💻 Software Engineering Intern — TechX (US, Remote)**  
-- Built systems for AI conversation analysis platform  
-- Worked across ingestion, intelligence & evaluation layers  
-- Deployed and managed development instances  
-- Contributed to scalable AI processing pipelines  
-
-**🧠 AI/ML Intern — HEProAI**  
-- Built ML-based student profiling system  
-- Designed scoring models (APS, WWS, CRS)  
-- Worked on feature engineering & recommendation systems  
-
-**🔐 Cybersecurity Intern — CDAC, Noida**  
-- Developed ransomware simulation tool  
-- Performed vulnerability assessment & testing  
-- Studied encryption & threat modeling  
-
-**🤖 AI Intern — Edunet (Microsoft & AICTE)**  
-- Built ML models using Scikit-learn  
-- Worked on data preprocessing & evaluation  
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-Python • C/C++ • Java • JavaScript  
-
-### ⚙️ Backend & Tools
-FastAPI • Flask • REST APIs • Git • Linux  
-
-### 🧠 AI / ML
-Scikit-learn • Pandas • Machine Learning • Data Processing  
-
-### 🔐 Systems & Security
-Cybersecurity • Encryption • System Design • Threat Modeling  
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=akashsalan&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=akashsalan&theme=tokyonight&hide_border=true" height="150"/>
-
-</div>
-
----
-
-## 🔥 Projects
-
-- 🌾 **Smart Crop Recommendation System** — ML-powered crop & fertilizer prediction with FastAPI backend  
-- 🎯 **Career Recommender API** — Flask-based ML system using Decision Trees  
-- 🔐 **Ransomware Simulator** — Security awareness tool with encryption simulation  
-- 🤖 **Discord Moderation Bot** — Automation using discord.py  
-
----
-
-## 🚀 What I'm Working On
-
-- Scaling **Phantom-OS** into a full AI productivity system  
-- Exploring **local/offline AI models**  
-- Building **fast, minimal, system-level tools**  
-
----
-
-## 🌐 Connect
-
-- GitHub: https://github.com/akashsalan  
-- LinkedIn: https://www.linkedin.com/in/akashsalan  
-
----
-
-<div align="center">
-
-⚡ *"I build systems that solve real problems — and I make them fast."*
-
-</div>
+- **Software Engineering Intern · TechX** — Built components for ingesting and evaluating conversation data and managed development instances for the analysis platform.
+- **AI/ML Intern · HEProAI** — Developed features and scoring models for a student profiling and recommendation system.
+- **Cybersecurity Intern · CDAC, Noida** — Built a ransomware simulator for security training and assessed software vulnerabilities.
+- **AI Intern · Edunet (Microsoft & AICTE)** — Prepared datasets and trained and evaluated machine learning models with scikit-learn.
