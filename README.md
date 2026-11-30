@@ -21,7 +21,7 @@ I'm a **Full Stack Engineer Intern at VALSEA** and a computer science engineerin
 | [**1** merged outside my repositories](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Amerged+-user%3Aakashsalan&type=pullrequests) | **2 days** current streak · **4 days** longest streak |
 | [**1** open](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Aopen&type=pullrequests) · [viap #28](https://github.com/Chunyu33/viap/pull/28) | **34** active days in the last 365 days |
 
-<sub>Updated 29 Nov 2026 (India time). Streaks count consecutive days with activity on my [public contribution calendar](https://github.com/akashsalan?tab=overview). Longest streak covers my account history.</sub>
+<sub>Updated 30 Nov 2026 (India time). Streaks count consecutive days with activity on my [public contribution calendar](https://github.com/akashsalan?tab=overview). Longest streak covers my account history.</sub>
 
 <!-- github-contributions:end -->
 
