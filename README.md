@@ -17,11 +17,11 @@ I'm a **Full Stack Engineer Intern at VALSEA** and a computer science engineerin
 
 | Public pull requests | GitHub contribution calendar |
 | --- | --- |
-| [**4** merged](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Amerged&type=pullrequests) | **173** contributions in the last 365 days |
-| [**1** merged outside my repositories](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Amerged+-user%3Aakashsalan&type=pullrequests) | **0 days** current streak · **4 days** longest streak |
-| [**1** open](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Aopen&type=pullrequests) · [viap #28](https://github.com/Chunyu33/viap/pull/28) | **34** active days in the last 365 days |
+| [**5** merged](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Amerged&type=pullrequests) | **174** contributions in the last 365 days |
+| [**2** merged outside my repositories](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Amerged+-user%3Aakashsalan&type=pullrequests) | **0 days** current streak · **4 days** longest streak |
+| [**0** open](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aakashsalan+is%3Aopen&type=pullrequests) | **34** active days in the last 365 days |
 
-<sub>Updated 01 Dec 2026 (India time). Streaks count consecutive days with activity on my [public contribution calendar](https://github.com/akashsalan?tab=overview). Longest streak covers my account history.</sub>
+<sub>Updated 03 Dec 2026 (India time). Streaks count consecutive days with activity on my [public contribution calendar](https://github.com/akashsalan?tab=overview). Longest streak covers my account history.</sub>
 
 <!-- github-contributions:end -->
 
