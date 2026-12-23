@@ -39,7 +39,8 @@ On a Moto G34 5G, I measured **3.43 seconds** from the end of speech to the end 
 ## Experience
 
 **Full Stack Engineer Intern · VALSEA**<br>
-Singapore, remote · July 2026–present
+Singapore, remote · July 2026–present<br>
+💻 [Work GitHub — @akashvalsea](https://github.com/akashvalsea)
 
 - Maintain **15+ REST endpoints** for speech and translation, including request routing and input validation.
 - Added automatic language detection to the transcription playground by connecting a new toggle to the existing speech pipeline. Updated the API documentation.
