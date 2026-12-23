@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-labelledby="title desc">
+  <title id="title">How SustainRoute AI scores a trip</title>
+  <desc id="desc">The Eco profile weights sustainability, cost, time and convenience at 65%, 15%, 10% and 10%. The Budget profile changes those weights to 20%, 55%, 15% and 10%.</desc>
+  <rect x="1" y="1" width="898" height="182" rx="17" fill="#f0f4eb" stroke="#cbdbcf" stroke-width="2"/>
+  <g font-family="'Segoe UI',Arial,sans-serif" fill="#17363c" font-size="23" font-weight="600">
+    <rect x="60" y="20" width="21" height="21" rx="5" fill="#1b6058"/>
+    <text x="90" y="39">Sustainability</text>
+    <rect x="335" y="20" width="21" height="21" rx="5" fill="#afdfc3"/>
+    <text x="365" y="39">Cost</text>
+    <rect x="505" y="20" width="21" height="21" rx="5" fill="#f1cb88"/>
+    <text x="535" y="39">Time</text>
+    <rect x="666" y="20" width="21" height="21" rx="5" fill="#b6cfe9"/>
+    <text x="696" y="39">Convenience</text>
+    <text x="27" y="89" font-size="25">Eco</text>
+    <rect x="151" y="59" width="466" height="43" rx="6" fill="#1b6058"/>
+    <text x="384" y="89" text-anchor="middle" fill="#ffffff">65%</text>
+    <rect x="619" y="59" width="106" height="43" rx="6" fill="#afdfc3"/>
+    <text x="672" y="89" text-anchor="middle">15%</text>
+    <rect x="727" y="59" width="70" height="43" rx="6" fill="#f1cb88"/>
+    <text x="762" y="89" text-anchor="middle">10%</text>
+    <rect x="799" y="59" width="70" height="43" rx="6" fill="#b6cfe9"/>
+    <text x="834" y="89" text-anchor="middle">10%</text>
+    <text x="27" y="142" font-size="25">Budget</text>
+    <rect x="151" y="112" width="142" height="43" rx="6" fill="#1b6058"/>
+    <text x="222" y="142" text-anchor="middle" fill="#ffffff">20%</text>
+    <rect x="295" y="112" width="394" height="43" rx="6" fill="#afdfc3"/>
+    <text x="492" y="142" text-anchor="middle">55%</text>
+    <rect x="691" y="112" width="106" height="43" rx="6" fill="#f1cb88"/>
+    <text x="744" y="142" text-anchor="middle">15%</text>
+    <rect x="799" y="112" width="70" height="43" rx="6" fill="#b6cfe9"/>
+    <text x="834" y="142" text-anchor="middle">10%</text>
+  </g>
+</svg>

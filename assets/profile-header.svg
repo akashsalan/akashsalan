@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 338" width="1200" height="338" role="img" aria-labelledby="title desc">
-<title id="title">Akash Salan — Backend engineering and applied ML</title>
+<title id="title">Akash Salan — Full-stack engineering and applied ML</title>
 <desc id="desc">An animated mint signal travels across a wireframe landscape on a midnight blue background.</desc>
 <defs>
   <linearGradient id="paper" x2="1" y2="0.54" gradientUnits="objectBoundingBox"><stop stop-color="#101c2c"/><stop offset="0.56" stop-color="#112536"/><stop offset="1" stop-color="#0b2631"/></linearGradient>
@@ -81,5 +81,5 @@
 <text x="102" y="69" fill="#b5d3d7" font-family="ui-monospace,Consolas,monospace" font-size="16" letter-spacing="2.2">JAMMU &amp; KASHMIR, INDIA</text>
 <text x="52" y="193" font-family="Georgia,'Times New Roman',serif" font-size="98" letter-spacing="-5.2" fill="#faf6e9">Akash <tspan font-style="italic" fill="#a7e7cf">Salan</tspan></text>
 <path d="M56 232h524" stroke="#43606a"/>
-<text x="56" y="278" fill="#dfe9e6" font-family="'Segoe UI',Arial,sans-serif" font-size="28">Backend engineering <tspan fill="#84cabb">/</tspan> Applied ML</text>
+<text x="56" y="278" fill="#dfe9e6" font-family="'Segoe UI',Arial,sans-serif" font-size="28">Full-stack engineering <tspan fill="#84cabb">/</tspan> Applied ML</text>
 </svg>
